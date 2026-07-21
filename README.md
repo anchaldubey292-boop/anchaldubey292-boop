@@ -67,7 +67,7 @@
 
 # 💻 AI Projects
 
-### 💰 Personal Finance Tracker
+## 💰 Personal Finance Tracker
 
 ✔ Expense Tracking
 
@@ -78,6 +78,27 @@
 🔜 AI Expense Prediction
 
 🔜 Spending Forecast using Machine Learning
+
+
+## 📊 Student Performance Analyzer
+
+Beginner-friendly **Python + Pandas** project for analyzing student data.  
+Reads a CSV, performs **EDA**, and extracts insights like average marks, highest/lowest scores, and the class topper.
+
+---
+
+## ⚡ Features
+- Load CSV dataset  
+- Count students  
+- Average, highest & lowest marks  
+- Identify class topper  
+- Generate summary statistics  
+
+---
+
+## 🛠 Tech Stack
+🐍 Python • 🐼 Pandas • ☁ Google Colab • 📄 CSV  
+
 
 ---
 
